@@ -9,11 +9,11 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts - Inter (Netra) -->
+    <!-- Fuentes de Google - Inter (Netra) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- Custom CSS -->
+    <!-- CSS Personalizado -->
     <style>
         :root {
             --primary-color: #e91e63;
@@ -110,7 +110,7 @@
     @yield('styles')
 </head>
 <body>
-    <!-- Navigation -->
+    <!-- Navegación -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
         <div class="container">
             <a class="navbar-brand" href="{{ route('home') }}">
@@ -186,7 +186,7 @@
         </div>
     </nav>
 
-    <!-- Main Content -->
+    <!-- Contenido Principal -->
     <main>
         @if(session('success'))
             <div class="alert alert-success alert-dismissible fade show" role="alert">
@@ -217,7 +217,7 @@
         @yield('content')
     </main>
 
-    <!-- Footer -->
+    <!-- Pie de Página -->
     <footer class="footer">
         <div class="container">
             <div class="row">
@@ -241,7 +241,7 @@
         </div>
     </footer>
 
-    <!-- Bootstrap JS -->
+    <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     
     @yield('scripts')

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Portal de Talleres para Mujeres Emprendedoras</title>
     
-    <!-- Google Fonts - Inter (Netra) -->
+    <!-- Fuentes de Google - Inter (Netra) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -16,6 +16,7 @@
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     
+    <!-- CSS Personalizado -->
     <style>
         :root {
             --primary-color: #e91e63;
@@ -369,7 +370,7 @@
     </style>
 </head>
 <body>
-    <!-- Navigation -->
+    <!-- Navegación -->
     <nav class="navbar navbar-expand-lg navbar-dark" style="background: rgba(0,0,0,0.1); backdrop-filter: blur(10px);">
         <div class="container">
             <a class="navbar-brand" href="#">
@@ -392,7 +393,7 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- Sección Hero -->
     <section class="hero-section d-flex align-items-center">
         <div class="floating-shapes">
             <div class="shape"></div>
@@ -465,7 +466,7 @@
         </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- Sección de Servicios -->
     <section id="servicios" class="py-5" style="background: #f8f9fa;">
         <div class="container">
             <h2 class="section-title">¿Qué Ofrecemos?</h2>
@@ -555,7 +556,7 @@
         </div>
     </section>
 
-    <!-- Testimonials Section -->
+    <!-- Sección de Testimonios -->
     <section class="py-5">
         <div class="container">
             <h2 class="section-title">Lo Que Dicen Nuestras Emprendedoras</h2>
@@ -630,7 +631,7 @@
         </div>
     </section>
 
-    <!-- CTA Section -->
+    <!-- Sección CTA -->
     <section class="py-5" style="background: var(--gradient-primary);">
         <div class="container text-center">
             <h2 class="text-white fw-bold mb-3">¿Lista para Empoderar tu Emprendimiento?</h2>
@@ -643,7 +644,7 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- Pie de Página -->
     <footer class="footer">
         <div class="container">
             <div class="row">
@@ -699,7 +700,7 @@
         </div>
     </footer>
 
-    <!-- Bootstrap JS -->
+    <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
